@@ -1,0 +1,14 @@
+<resources>
+
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorSecondary">#F4FEED</color>
+    <color name="colorAccent">#FF9800</color>
+    <color name="darkGray">#333333</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray">#666666</color>
+    <color name="light_gray">#DDDDDD</color>
+    <color name="lightBackground">#F4FAF0</color>
+    <color name="scanButtonTint">#663BB1</color>
+
+</resources>

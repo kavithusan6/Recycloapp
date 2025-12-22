@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">RECYCLO</string>
+    <string name="app_description">Easily sort your household waste, schedule pickups, and build eco-friendly habits with Recyclo.</string>
+
+    <string name="get_started">Get Started</string>
+    <string name="skip">Skip ></string>
+    <string name="next">Next ></string>
+    <string name="reduce">REDUCE</string>
+    <string name="reduce_desc">Use less. Avoid unnecessary waste by choosing only what you need.</string>
+    <string name="reuse">REUSE</string>
+    <string name="reuse_desc">Use again. Find new ways to use items instead of throwing them away.</string>
+    <string name="back">Back</string>
+
+    <string name="login">Log in</string>
+    <string name="email_address">Email address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="or_login_with">Or Login with</string>
+    <string name="dont_have_account">Don’t have an account? </string>
+    <string name="app_name1">Account UI</string>
+
+    <string name="signup_title">Create account</string>
+    <string name="hint_username">Your username</string>
+    <string name="hint_email">Your email</string>
+    <string name="hint_password">Your password</string>
+    <string name="terms_accept">I accept the terms and privacy policy</string>
+    <string name="btn_signup">Sign up</string>
+    <string name="already_account">Already have an account?</string>
+
+
+    <string name="hint_search_items">Search items...</string>
+    <string name="title_recycling_guide">Recycling Guide</string>
+    <string name="title_quick_access">Quick Access</string>
+    <string name="desc_faq">FAQ </string>
+    <string name="desc_other">Other</string>
+    <string name="desc_recycle_bin">Recycle</string>
+    <string name="desc_nearby">Nearby</string>
+    <string name="desc_exchange">Exchange</string>
+    <string name="desc_category4">Category</string>
+    <string name="desc_donation">Donation</string>
+    <string name="desc_news">News</string>
+    <string name="desc_guide">Guide </string>
+
+
+    <string name="hint_search">Search</string>
+
+    <string name="btn_scan_item">Scan your scrap item</string>
+
+    <string name="menu_sell">Sell your Waste</string>
+    <string name="menu_shop">Shopping Items</string>
+
+    <string name="title_sell_waste">Sell your Waste</string>
+    <string name="hint_search_scrap">Search scrap rate</string>
+
+
+    <string name="search_hint">Search</string>
+    <string name="shop_title">Shop</string>
+    <string name="product_electronics">Electronic things</string>
+    <string name="product_shoes">Shoes items</string>
+    <string name="product_battery">Battery</string>
+    <string name="product_handbags">Upscaled Handbags</string>
+    <string name="product_toothcare">Hand made Tooth care</string>
+    <string name="product_handbags_alt">Upscaled Handbags</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_enter_name">Enter name</string>
+    <string name="sample_name">Kavithusan</string>
+    <string name="label_email">Email</string>
+    <string name="hint_enter_email">Enter email</string>
+    <string name="sample_email">Kavithusangmail.com</string>
+    <string name="label_phone">Phone</string>
+    <string name="hint_enter_phone">Enter phone</string>
+    <string name="sample_phone">+94768071444</string>
+    <string name="label_gender">Gender</string>
+    <string name="hint_enter_gender">Enter gender</string>
+    <string name="sample_gender">Male</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="hint_enter_dob">Enter DOB</string>
+    <string name="sample_dob">06 - August - 2002</string>
+    <string name="btn_save">Save</string>
+
+    <string name="sell_history">Sell History</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="my_address">My Address</string>
+    <string name="my_favorite">My Favorite</string>
+    <string name="sign_out">Sign out</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_wish">Wish</string>
+    <string name="nav_account">Account</string>
+    <string name="edit_profile">Edit profile</string>
+
+
+</resources>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
